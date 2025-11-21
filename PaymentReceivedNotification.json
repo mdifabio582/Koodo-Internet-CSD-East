@@ -1,0 +1,11 @@
+{
+	"cmdbId": 24872
+	"name": "PaymentReceivedNotification"
+	"xDiagramUrl": "https://miro.com/app/board/uXjVJLJ_sNI=/",
+	"tmfDomain": "Customer",
+	"payload":{
+		"AccountCrmId":"114688417","PaymentNumber":"P-07106417","Id":"8a3685f09a7768ff019a92cbed7639b6","UpdatedDate":"2025-11-17T17:10:29.000Z","Source":"PaymentRun","AccountId":"8a369a84980d3b2f019818ccfcc20453","ReferenceId":"01KA9CQW0FQW7BW1AG0GW4BZN3","Type":"Electronic","CreatedDate":"2025-11-17T17:10:29.000Z","RefundAmount":0,"SourceName":"PaymentRun","Amount":12.78,"Status":"Processed","EffectiveDate":"2025-11-17"
+	}
+	
+}
+
